@@ -1,4 +1,4 @@
-# 📚 BookMarker – Sistema de Marcador de Livros
+# 📚 LibraFlask – Sistema de Marcador de Livros
 
 Este sistema permite que usuários registrem, atualizem, consultem e removam livros de uma biblioteca pessoal. Ele é dividido em uma **API Flask** e um **frontend em HTML, CSS e JavaScript puro**.
 
